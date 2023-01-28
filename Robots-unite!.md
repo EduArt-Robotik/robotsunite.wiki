@@ -19,4 +19,5 @@ Der erste Wettbewerb dieses Projekts wurde unter dem Titel _Find life on Mars_ a
 - Willibald-Gluck-Gymnasium Neumarkt
 - Wilhelm-Löhe-Schule Nürnberg
 - Jenaplan-Gymnasium Nürnberg
+
 Die von Schülern gebauten Hindernisse wurden am 23. Juli 2021 zu einer "Marslandschaft" im Besucherzentrum "THE IMPULSE" bei Siemens in Amberg zusammengesetzt. Insgesamt nahmen ca. 100 begeisterte Schüler und Angehörige an der Veranstaltung teil. Weitere Informationen sind auf den Seiten der [TH Nürnberg](https://www.th-nuernberg.de/fakultaeten/efi/forschung/forschungsaktive-labore/mobile-robotik/find-life-on-mars/) zu finden: 
