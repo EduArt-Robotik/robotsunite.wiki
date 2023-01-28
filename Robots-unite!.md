@@ -12,6 +12,14 @@ P<sub>Gesamt</sub> =
 `+ 100 Punkte` für das erstmalige Überwinden jedes aktiven Hindernisses durch einen Roboter  
 `+ 300 Punkte` für das Lösen von Spezialaufgaben
 
+# Layout der Wettbewerbsumgebung
+Die Wettbewerbsarena (Bereich, in dem die Roboter fahren) ist nur ein Teil der Umgebung. In ihr werden die herausfordernden Elemente der _Challengers_ aufgebaut. Folgende weitere Bereiche umfasst die gesamte Umgebung:
+- Für jeden Bediener (Operator) gibt es eine "Operator Booth". Die Bediener der Roboter haben keine Sichtverbindung zu den Robotern. Sie können nur die vom Roboter übertragenen Daten (Kamerabild, Laserscan, ...) auf ihren Monitoren nutzen.
+Auch sollen andere Teammitglieder nicht mit den Bedienern während des Wettbewerbs sprechen.
+- Die Bediener der Roboter können eine Tonverbindung und/oder Bildübertragung zueinander aufbauen (MS Teams, Teamspeak, etc.). Zu beachten ist, dass ggfs. keine Internetverbindung vorhanden ist. Vorteilhaft ist es also Anwendungen zu nutzen, die auch lokal funktionieren (zur Not tut es auch ein Walkie Talkie oder Smartphone).
+- Über Computer im "Außenposten" können den Bedienern Textnachrichten gesendet werden. Dies soll simulieren, dass ein Außenposten ggfs. Informationen vor Ort erfassen und senden kann, allerdings mit nur einer geringen Bandbreite. Die Schüler im Außenposten können sich frei bewegen und haben damit auch Informationen durch direkten Sichtkontakt in die Wettbewerbsarena. Sie können durch
+Textbotschaften ihr Team unterstützen.
+
 # Vergangene Veranstaltungen
 ## Schuljahr 2021/22: Find life on Mars
 Der erste Wettbewerb dieses Projekts wurde unter dem Titel _Find life on Mars_ ausgetragen. Die teilnehmenden Schulen waren:
