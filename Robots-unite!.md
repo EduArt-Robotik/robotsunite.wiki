@@ -1,4 +1,4 @@
-Dieses Bildungsprojekt fördert die Zusammenarbeit zwischen Schulen. An jeder Schule wird ein individueller Roboter sowie anspruchsvolle Hindernisse und Aufgaben entwickelt. Das Besondere ist aber: Kein einzelner Roboter kann die gestellten Aufgaben alleine lösen. Da jede Schule nur einen Roboter ins Rennen schickt, müssen sich Schülerteams aus mehreren Schulen zusammenschließen.
+Dieses Bildungsprojekt fördert die Zusammenarbeit zwischen Schulen. An jeder Schule werden ein individueller Roboter sowie anspruchsvolle Hindernisse und Aufgaben entwickelt. Das Besondere ist aber: Kein einzelner Roboter kann die gestellten Aufgaben alleine lösen. Da jede Schule nur einen Roboter ins Rennen schickt, müssen sich Schülerteams aus mehreren Schulen zusammenschließen.
 
 # Regelwerk
 ## Zielsetzung
