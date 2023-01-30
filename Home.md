@@ -15,7 +15,6 @@ P<sub>Gesamt</sub> =
 `+ 100 Punkte` für das erstmalige Überwinden jedes aktiven Hindernisses durch einen Roboter  
 `+ 300 Punkte` für das Lösen von Spezialaufgaben
 
-
 ### Anforderungen an die Wettbewerbsroboter
 - Die Roboter dürfen ein maximales Gewicht von 20 kg nicht überschreiten.
 - Die Roboter müssen durch ein Rohr mit einem Durchmesser von 50 cm passen.
@@ -38,6 +37,7 @@ Textbotschaften ihr Team unterstützen.
 - Holzrampen aus OSB-Platten oder ähnlichem Material mit einer Steigung von 15&deg;
 - Rohr mit einem Durchmesser von 50 cm
 - Grobkörniger Kies
+<img src="https://github.com/EduArt-Robotik/robotsunite/blob/main/images/parcours/gravel.jpg" width="480px">
 
 ### Vergangene Veranstaltungen
 #### Schuljahr 2021/22: Find life on Mars
