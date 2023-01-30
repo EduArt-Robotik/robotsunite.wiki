@@ -34,7 +34,7 @@ Auch sollen andere Teammitglieder nicht mit den Bedienern während des Wettbewer
 Textbotschaften ihr Team unterstützen.
 
 #### Standardhindernisse
-- Holzpaletten mit einer Höhe von 100 mm. Diese können auch übereinander gelegt werden, um eine Stufenhöhe von bis zu 300 mm zu erreichen.
+- Europaletten (Maße: 1200 x 800 mm, Höhe 100 mm) oder Euro-Halbpaletten (Maße: 800 x 600 mm, Höhe 100 mm): Diese können auch übereinander gelegt werden, um eine Stufenhöhe von bis zu 300 mm zu erreichen.
 - Holzrampen aus OSB-Platten oder ähnlichem Material mit einer Steigung von 15&deg;
 - Rohr mit einem Durchmesser von 50 cm
 - Grobkörniger Kies
