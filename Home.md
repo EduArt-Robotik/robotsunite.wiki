@@ -1,12 +1,13 @@
+# Robots unite!
 Dieses Bildungsprojekt fördert die Zusammenarbeit zwischen Schulen. An jeder Schule werden ein individueller Roboter sowie anspruchsvolle Hindernisse und Aufgaben entwickelt. Das Besondere ist aber: Kein einzelner Roboter kann die gestellten Aufgaben alleine lösen. Da jede Schule nur einen Roboter ins Rennen schickt, müssen sich Schülerteams aus mehreren Schulen zusammenschließen. Der Projekttitel "Robots unite" bekommt zwei sehr unterschiedliche, aber passende Bedeutungen, je nachdem, ob er mit einem Ausrufezeichen im Imperativ oder mit einem Punkt im Indikativ verwendet wird:
 - "Robots unite!" &#8793; "Roboter, vereinigt Euch!"
 - "Robots unite." &#8793; "Roboter vereinen (Schüler)."
 
-# Regelwerk
-## Zielsetzung
+## Regelwerk
+### Zielsetzung
 In jeder Schule werden zwei Gruppen gebildet. Die erste Gruppe, _Robotics_ genannt, baut einen mobilen, geländegängigen Roboter. Die zweite Gruppe, _Challengers_ genannt, baut anspruchsvolle Hindernisse, die alle eingesetzten Roboter überwinden müssen. Die Schüler können sich je nach Interesse einer der beiden Gruppen anschließen. Am Wettbewerbstag treten die Roboter mehrerer Schulen gemeinsam an, um die Herausforderungen der _Challengers_ zu meistern.
 
-## Punktesystem
+### Punktesystem
 Die Fahrwege in der Wettkampfarena sind mit verschiedenen Hindernissen ausgestattet (ausgedacht und realisiert durch die _Challengers_). Für das Überwinden eines Hindernisses erhält das Team _Robotics_ eine bestimmte Anzahl von Punkten, die vom Punktestand der _Challengers_ abgezogen werden. Die _Challengers_ starten mit einer Anfangspunktzahl, die nicht unter ihren halben Wert fallen darf, um den Wettbewerb zu gewinnen. Am Ende des Wettbewerbs entscheidet der Punktestand, welches der beiden Teams gewinnt. Die Startpunktzahl der _Challengers_ ist die maximal erreichbare Punktzahl. Sie wird wie folgt berechnet
 
 P<sub>Gesamt</sub> =  
@@ -14,7 +15,7 @@ P<sub>Gesamt</sub> =
 `+ 100 Punkte` für das erstmalige Überwinden jedes aktiven Hindernisses durch einen Roboter  
 `+ 300 Punkte` für das Lösen von Spezialaufgaben
 
-# Layout der Wettbewerbsumgebung
+## Layout der Wettbewerbsumgebung
 Die Wettbewerbsarena (Bereich, in dem die Roboter fahren) ist nur ein Teil der Umgebung. In ihr werden die herausfordernden Elemente der _Challengers_ aufgebaut. Folgende weitere Bereiche umfasst die gesamte Umgebung:
 - Für jeden Bediener (Operator) gibt es eine "Operator Booth". Die Bediener der Roboter haben keine Sichtverbindung zu den Robotern. Sie können nur die vom Roboter übertragenen Daten (Kamerabild, Laserscan, ...) auf ihren Monitoren nutzen.
 Auch sollen andere Teammitglieder nicht mit den Bedienern während des Wettbewerbs sprechen.
@@ -22,8 +23,8 @@ Auch sollen andere Teammitglieder nicht mit den Bedienern während des Wettbewer
 - Über Computer im "Außenposten" können den Bedienern Textnachrichten gesendet werden. Dies soll simulieren, dass ein Außenposten ggfs. Informationen vor Ort erfassen und senden kann, allerdings mit nur einer geringen Bandbreite. Die Schüler im Außenposten können sich frei bewegen und haben damit auch Informationen durch direkten Sichtkontakt in die Wettbewerbsarena. Sie können durch
 Textbotschaften ihr Team unterstützen.
 
-# Vergangene Veranstaltungen
-## Schuljahr 2021/22: Find life on Mars
+## Vergangene Veranstaltungen
+### Schuljahr 2021/22: Find life on Mars
 Der erste Wettbewerb dieses Projekts wurde unter dem Titel _Find life on Mars_ ausgetragen. Die teilnehmenden Schulen waren:
 - Christoph-Jakob-Treu-Gymnasium Lauf
 - Willibald-Gluck-Gymnasium Neumarkt
