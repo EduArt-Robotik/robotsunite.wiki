@@ -15,7 +15,17 @@ P<sub>Gesamt</sub> =
 `+ 100 Punkte` für das erstmalige Überwinden jedes aktiven Hindernisses durch einen Roboter  
 `+ 300 Punkte` für das Lösen von Spezialaufgaben
 
-## Layout der Wettbewerbsumgebung
+
+### Anforderungen an die Wettbewerbsroboter
+- Die Roboter dürfen ein maximales Gewicht von 20 kg nicht überschreiten.
+- Die Roboter müssen durch ein Rohr mit einem Durchmesser von 50 cm passen.
+- Die Roboter müssen drahtlos gesteuert oder autonom (selbstentscheidend) betrieben werden können.
+
+Folgende Punkte, sollten während der Entwicklungsphasen berücksichtigt werden:
+- Es muss damit gerechnet werden, dass die vom Roboter gesendeten Daten aufgrund einer schlechten Signalqualität des Netzwerkes verzögert ankommen oder Daten verloren gehen.
+- Einige Teilaufgaben sollten durch die Roboter autonom gelöst werden können, z.B. die Erkennung von Lebenwesen oder anderen Robotern.
+
+### Layout der Wettbewerbsumgebung
 Die Wettbewerbsarena (Bereich, in dem die Roboter fahren) ist nur ein Teil der Umgebung. In ihr werden die herausfordernden Elemente der _Challengers_ aufgebaut. Folgende weitere Bereiche umfasst die gesamte Umgebung:
 - Für jeden Bediener (Operator) gibt es eine "Operator Booth". Die Bediener der Roboter haben keine Sichtverbindung zu den Robotern. Sie können nur die vom Roboter drahtlos übertragenen Daten (Kamerabild, Laserscan, ...) auf ihren Monitoren nutzen.
 Auch sollen andere Teammitglieder nicht mit den Bedienern während des Wettbewerbs sprechen.
@@ -23,8 +33,11 @@ Auch sollen andere Teammitglieder nicht mit den Bedienern während des Wettbewer
 - Über Computer im "Außenposten" können den Bedienern Textnachrichten gesendet werden. Dies soll simulieren, dass ein Außenposten ggfs. Informationen vor Ort erfassen und senden kann, allerdings mit nur einer geringen Bandbreite. Die Schüler im Außenposten können sich frei bewegen und haben damit auch Informationen durch direkten Sichtkontakt in die Wettbewerbsarena. Sie können durch
 Textbotschaften ihr Team unterstützen.
 
-## Vergangene Veranstaltungen
-### Schuljahr 2021/22: Find life on Mars
+#### Standardhindernisse
+
+
+### Vergangene Veranstaltungen
+#### Schuljahr 2021/22: Find life on Mars
 Der erste Wettbewerb dieses Projekts wurde unter dem Titel _Find life on Mars_ ausgetragen. Die teilnehmenden Schulen waren:
 - Christoph-Jakob-Treu-Gymnasium Lauf
 - Willibald-Gluck-Gymnasium Neumarkt
