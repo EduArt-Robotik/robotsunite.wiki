@@ -36,10 +36,10 @@ Textbotschaften ihr Team unterstützen.
 
 | Material             |  Beispielbild |
 |:-------------------------|:-------------------------:
-| Grobkörniger Kies | <img src="https://github.com/EduArt-Robotik/robotsunite/blob/main/images/parcours/gravel.jpg" width="480px">
+| Grobkörniger Kies | <a href="https://github.com/EduArt-Robotik/robotsunite/blob/main/images/parcours/gravel.jpg"><img src="https://github.com/EduArt-Robotik/robotsunite/blob/main/images/parcours/gravel.jpg" width="480px"></a>
 | Europaletten (Maße: 1200 x 800 mm, Höhe 100 mm) oder Euro-Halbpaletten (Maße: 800 x 600 mm, Höhe 100 mm): Diese können auch übereinander gelegt werden, um eine Stufenhöhe von bis zu 300 mm zu erreichen. |  
-| Holzrampen aus OSB-Platten oder ähnlichem Material mit einer Steigung von 15&deg; |  
-| Rohr mit einem Durchmesser von 50 cm |  
+| Holzrampen aus OSB-Platten oder ähnlichem Material mit einer Steigung von 15&deg; | <a href="https://github.com/EduArt-Robotik/robotsunite/blob/main/images/parcours/ramps.jpg"><img src="https://github.com/EduArt-Robotik/robotsunite/blob/main/images/parcours/ramps.jpg" width="480px"></a>   
+| Rohr mit einem Durchmesser von 50 cm | <a href="https://github.com/EduArt-Robotik/robotsunite/blob/main/images/parcours/pipe_50cm.jpg"><img src="https://github.com/EduArt-Robotik/robotsunite/blob/main/images/parcours/pipe_50cm.jpg" width="480px"></a>  
 
 ### Vergangene Veranstaltungen
 #### Schuljahr 2021/22: Find life on Mars
