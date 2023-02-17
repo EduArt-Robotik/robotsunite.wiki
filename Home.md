@@ -2,6 +2,8 @@
 Dieses Bildungsprojekt fördert die Zusammenarbeit zwischen Schulen. An jeder Schule werden ein individueller Roboter sowie anspruchsvolle Hindernisse und Aufgaben entwickelt. Das Besondere ist aber: Kein einzelner Roboter kann die gestellten Aufgaben alleine lösen. Da jede Schule nur einen Roboter ins Rennen schickt, müssen sich Schülerteams aus mehreren Schulen zusammenschließen. Der Projekttitel "Robots unite" bekommt zwei sehr unterschiedliche, aber passende Bedeutungen, je nachdem, ob er mit einem Ausrufezeichen im Imperativ oder mit einem Punkt im Indikativ verwendet wird:
 - "Robots unite!" &#8793; "Roboter, vereinigt Euch!"
 - "Robots unite." &#8793; "Roboter vereinen (Schüler)."
+![](https://github.com/EduArt-Robotik/robotsunite/blob/main/images/robotsunite_1600.jpg)
+*Grafik: Magdalena*
 
 ## Regelwerk
 ### Zielsetzung
